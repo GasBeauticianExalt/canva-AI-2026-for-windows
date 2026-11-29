@@ -1,4 +1,3 @@
-
 # Canva · 2026
 
 <img src="https://content-management-files.canva.com/7646a7af-f7b9-4f05-8177-70a9c6411aa0/clientuibusinessproductdownloadpageshomeimageswindows-mobile.png" width="60%" />
@@ -9,7 +8,7 @@ The desktop app connects to your Canva account, allowing you to access your desi
 
 ---
 
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest))
 
 ### Key Features
 
